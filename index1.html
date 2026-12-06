@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest | Sample Event Page</title>
+    
+    <!-- Font Awesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style1.css">
+    
+    <!-- Internal CSS for footer font size -->
+    <style>
+        footer {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>CodeQuest</h1>
+        <p>Unleash your logic, build cool projects, and compete with the best.</p>
+    </header>
+
+    <main class="container">
+        <!-- About Section -->
+        <section id="about">
+            <h2>About the Event</h2>
+            <p>
+                Join us from <strong>Day 1<sup>st</sup> to Day 3<sup>rd</sup></strong> for an exciting coding and innovation festival. 
+                <em>This sample event is open to <em>every</em> learner.</em> 
+                Our guiding spirit is <i>"उद्यमेन हि सिध्यन्ति कार्याणि"</i> (Success comes through effort and action).
+            </p>
+            <p>
+                <em>This is a practice page and is <strong>not linked to any real event</strong>.</em>
+            </p>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events">
+            <h2>Events</h2>
+            
+            <div class="event-card">
+                <!-- Inline style on CodeSprint h3 -->
+                <h3 style="color: #d9534f;">CodeSprint</h3>
+                <p>A fast-paced algorithmic programming marathon to test your problem-solving speed. <b>Team Size: 2 Members</b></p>
+            </div>
+
+            <div class="event-card">
+                <h3>H<sub>2</sub>O Rocket Launch</h3>
+                <p>Design, build, and launch pressurized water rockets for maximum distance and accuracy. <b>Team Size: 3-4 Members</b></p>
+            </div>
+
+            <div class="event-card">
+                <h3>Math Mania (a<sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>)</h3>
+                <p>Solve tricky geometry puzzles, number theory riddles, and rapid calculation rounds. <b>Team Size: Individual (1 Member)</b></p>
+            </div>
+
+            <div class="button-group">
+                <button type="button" class="btn">
+                    <i class="fa-solid fa-compass"></i> Explore Events
+                </button>
+                <button type="button" class="btn">
+                    <i class="fa-solid fa-layer-group"></i> View Rounds
+                </button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact</h2>
+            <ul class="contact-list">
+                <li><i class="fa-solid fa-envelope"></i> sample@example.com</li>
+                <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+                <li><i class="fa-solid fa-location-dot"></i> Room 101</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>CodeQuest practice page by Vansh Sinha.</p>
+    </footer>
+
+    <!-- Task 7: Inline styles have higher CSS specificity than external element/class selectors, so the inline color overrides the external h3 rule. -->
+</body>
+</html>

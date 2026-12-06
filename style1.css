@@ -1,0 +1,111 @@
+/* Task 5: Body typography and line height */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333333;
+}
+
+/* Task 4 & 5: ID selector and Hex color for header */
+#main-header {
+    background-color: #1e293b; /* Hex color */
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Task 5: h1 sizing and uppercase */
+h1 {
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+/* Task 5: Main content width using % unit */
+.container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+/* Task 5: h2 centred, underlined, and rgb() color */
+h2 {
+    text-align: center;
+    text-decoration: underline;
+    color: rgb(30, 64, 175); /* RGB color */
+    margin-bottom: 20px;
+}
+
+/* Task 5: h3 using hsl() color */
+h3 {
+    color: hsl(210, 75%, 35%); /* HSL color */
+    margin-top: 0;
+}
+
+/* Task 4 & 6: Class selector .event-card with Box Model properties */
+.event-card {
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+/* Task 6: Contact list without bullets and with a left border */
+.contact-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.contact-list li {
+    border-left: 4px solid #2563eb;
+    padding: 8px 15px;
+    margin-bottom: 10px;
+    background-color: #ffffff;
+}
+
+.contact-list i {
+    margin-right: 10px;
+    color: #2563eb;
+}
+
+/* Task 5 & 6: Buttons with em padding, rounded corners, no default border, and :hover */
+.button-group {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 0.7em 1.4em; /* em unit */
+    border-radius: 6px;
+    border: none;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: background-color 0.2s ease;
+}
+
+.btn i {
+    margin-right: 6px;
+}
+
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e2e8f0;
+    color: #475569;
+    margin-top: 40px;
+}
